@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 (2026-06-03)
+
+Full Changelog: [v1.2.0...v1.3.0](https://github.com/openai/openai-cli/compare/v1.2.0...v1.3.0)
+
+### Features
+
+* **api:** responses.moderation and chat_completions.moderation ([d660d08](https://github.com/openai/openai-cli/commit/d660d0873624f3895d9463ec98e6afc9d63a52b8))
+
 ## 1.2.0 (2026-06-01)
 
 Full Changelog: [v1.1.2...v1.2.0](https://github.com/openai/openai-cli/compare/v1.1.2...v1.2.0)
